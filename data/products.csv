@@ -1,0 +1,10 @@
+id,name,category,description,price,stock_quantity,is_active,is_demo
+1,Classic Ruled Notebook (A5),Notebooks,[DEMO] 160-page A5 ruled notebook with cream paper,120.00,25,1,1
+2,Dot Grid Journal (A5),Notebooks,[DEMO] 192-page hardcover dot grid journal for bullet journaling,240.00,12,1,1
+3,Smooth Gel Pen - Blue (0.5mm),Pens,[DEMO] Quick-dry blue gel ink pen with comfort grip,25.00,60,1,1
+4,Smooth Gel Pen - Black (0.5mm),Pens,[DEMO] Quick-dry black gel ink pen with comfort grip,25.00,45,1,1
+5,Graphite Pencil Pack (HB - 5 pcs),Pencils,[DEMO] Pack of 5 pre-sharpened HB graphite pencils,50.00,30,1,1
+6,Dust-Free Soft Eraser,Erasers,[DEMO] Clean-erasing white vinyl eraser for graphite,15.00,40,1,1
+7,Transparent Acrylic Ruler (30cm),Rulers,[DEMO] Clear 30cm/12-inch ruler with metric and imperial markings,35.00,18,1,1
+8,Pastel Highlighter Set (4 pcs),Markers,[DEMO] Chisel-tip pastel highlighters in 4 soft shades,140.00,0,1,1
+9,Archived Vintage Fountain Pen,Pens,[DEMO] Discontinued seasonal item (inactive in catalogue),450.00,5,0,1

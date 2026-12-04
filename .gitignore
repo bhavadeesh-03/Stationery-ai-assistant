@@ -1,0 +1,26 @@
+# Environment variables (never commit real API keys!)
+.env
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local SQLite database and ChromaDB vector store
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+data/chroma/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

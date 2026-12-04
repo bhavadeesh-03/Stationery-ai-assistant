@@ -1,0 +1,8 @@
+id,category,question,answer,is_demo
+1,General,"What stationery products does PaperNest sell?","[DEMO EXAMPLE] PaperNest sells everyday stationery including ruled and dot-grid notebooks, gel pens, HB graphite pencils, soft erasers, acrylic rulers, and pastel highlighters. Please ask about a specific item to check demo prices and stock.",1
+2,Hours,"What are your opening hours?","[DEMO EXAMPLE] PaperNest is open Monday to Saturday from 9:30 AM to 7:30 PM, and closed on Sundays. Please confirm holiday hours with the shop owner.",1
+3,Delivery,"Do you offer local delivery?","[DEMO EXAMPLE] We offer local delivery within a 5 km radius of the shop for orders above Rs. 200. Delivery outside this radius or exact pincode availability must be confirmed with the shop owner.",1
+4,Returns,"What is your return or exchange policy?","[DEMO EXAMPLE] Unused stationery items in original packaging can be exchanged within 7 days of purchase with a valid bill. Opened pens or notebooks with writing cannot be returned.",1
+5,Orders,"How do I place an order?","[DEMO EXAMPLE] Tell the assistant which product and quantity you want along with your name and contact number. We will show an order summary first, and your order is only saved after you explicitly confirm it.",1
+6,Payments,"What payment methods do you accept?","[DEMO EXAMPLE] We accept cash, UPI, and major debit or credit cards at the shop. Payment details for delivery orders are confirmed by the shop owner.",1
+7,Bulk Orders,"Do you accept bulk or school stationery orders?","[DEMO EXAMPLE] Yes, we accept bulk orders for schools and offices. Because bulk pricing and lead times depend on quantity, please confirm final quotes directly with the shop owner.",1
